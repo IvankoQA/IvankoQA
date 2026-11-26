@@ -1,19 +1,18 @@
 # Ivan Kozenko
 
-**Senior Automation QA Engineer** 📍 Poland (Remote)
+**Senior Test Automation Engineer** · AI-Driven Quality Engineering 📍 Batumi, Georgia (Remote, CET)
 
 ---
 
 ### 📝 SUMMARY
-Senior Automation QA Engineer with **8+ years of experience**. My journey evolved from manual testing and simple scripts to designing complex, **AI-enhanced E2E architectures**. I specialize in the **Playwright & TypeScript** ecosystem, with a proven track record of building frameworks from scratch and leading teams to refactor legacy suites into stable CI/CD pipelines. 
-
-I focus on making quality an integral part of the SDLC, utilizing modern AI tools (**Cursor, Claude Code**) to maintain high code quality and delivery speed.
+Senior Test Automation Engineer with **8+ years of experience** in software quality engineering. I build scalable **TypeScript and Playwright** automation for web and mobile, design framework architecture and CI integration, and maintain a suite of **2,000+ automated tests**. I apply AI across the testing lifecycle with **Claude Code and Cursor**.
 
 ---
 
-### 🏆 KEY WINS (TEAM IMPACT)
-* 🚀 **Release Strategy:** Shifted from bi-weekly to **twice-a-week releases** by rebalancing the test pyramid: moving heavy logic to the API layer while keeping E2E tests lean and focused.
-* 👥 **QA Process Evolution:** Transitioned the team to a **Generalist QA model** by mentoring manual testers to automate their own features, eliminating hand-off bottlenecks and leveraging product expertise in scripts.
+### 🏆 KEY WINS
+* 🚀 **Release Strategy:** Contributed to moving release cadence from bi-weekly to **twice-a-week** by rebalancing the test pyramid: heavy logic at the API layer, lean E2E.
+* 📱 **Mobile Automation:** Extended the framework to **Android and iOS** with WebdriverIO and Appium.
+* 👥 **QA Process Evolution:** Enabled self-service testing so feature teams can run and maintain E2E suites independently.
 
 ---
 
@@ -21,58 +20,45 @@ I focus on making quality an integral part of the SDLC, utilizing modern AI tool
 
 | Category | Technologies |
 | :--- | :--- |
-| **Automation & Perf** | **Playwright** (Custom Fixtures, Sharding), **k6** (Load Testing), **Cypress**, E2E Architecture |
-| **Languages & Patterns** | **TypeScript**, **JavaScript** (Node.js), SQL, Design Patterns (**POM, Factory, Singleton**), Clean Code |
-| **API & Data** | REST, GraphQL, Contract Testing, JSON Schema validation, Native Playwright Mocking, Database Testing |
-| **Infra & CI/CD** | **GitHub Actions**, Docker, Jenkins Pipelines, Linux, Git |
-| **AI Productivity** | **Cursor** (AI IDE), **Claude Code** (CLI), GitHub Copilot CLI, Continue.dev, LLM Prompt Engineering |
-| **Observability** | Datadog, Allure Reports, TestRail, Xray, Jira, Test Strategy Planning |
+| **Automation & Mobile** | **Playwright**, **Cypress**, **WebdriverIO**, **Appium** (Android & iOS), parallelization, sharding |
+| **Languages** | **TypeScript**, **JavaScript**, SQL |
+| **Testing & Architecture** | E2E, API, contract, regression, cross-browser; POM, Component Object Model, test pyramid |
+| **API & Data** | Postman, Newman, REST, GraphQL, JSON Schema, mocking, database testing |
+| **Infra & CI/CD** | **GitHub Actions**, Jenkins, Azure Pipelines, Docker, AWS/GCP (basic), Git |
+| **Performance & Observability** | k6, Lighthouse, Datadog, Allure Reports |
+| **AI-Assisted Engineering** | **Claude Code**, **Cursor**, context engineering, AI-assisted test generation, reusable AI instructions and Skills |
 
 ---
 
 ### 💼 PROFESSIONAL EXPERIENCE
 
-#### **Forvana Gaming** | Senior Automation QA Engineer | *04.2024 — 03.2026*
-* **Framework Architecture:** Architected a scalable Playwright E2E framework for a high-load gaming platform.
-* **Scalability:** Optimized execution via **Parallelization and Sharding** to maintain performance at scale.
-* **Technical Excellence:** Improved Testability (custom IDs, API hooks) and led Code Reviews for AQA scripts.
-* **Performance:** Conducted baseline load testing with **k6** to identify bottlenecks early in the SDLC.
-* **Mentoring & AI:** Established JS/TS best practices and AI-driven workflows, reducing script maintenance overhead.
+#### **Forvana Gaming** | Senior Automation QA Engineer | *04.2024 — Present*
+* **Automation at scale:** Build and maintain a Playwright/TypeScript ecosystem of 2,000+ tests for a high-load gaming platform, with parallelization and sharding.
+* **Architecture:** Design automation architecture with functional programming principles and the Component Object Model.
+* **Mobile:** Extend automation to Android and iOS with WebdriverIO and Appium.
+* **Self-service testing:** Enable feature teams to run and maintain E2E suites independently; improve testability through custom test IDs and API hooks.
+* **AI in the lifecycle:** Use Claude Code and Cursor for test generation, failure investigation, refactoring and flaky-test maintenance, with validation of all AI output.
+* **Balance:** Combine automated regression with exploratory testing for complex gaming mechanics.
 
-#### **Comparus UA** | Senior AQA Engineer | *04.2021 — 04.2024*
-* **Scale & Complexity:** Automated 150+ E2E tests for 20+ microservices within a multi-tenant Fintech ecosystem.
-* **Cross-Team Impact:** Aligned automation strategies with DevOps/Backend teams, increasing **release frequency by 4x**.
-* **Quality Engineering:** Built a modular API testing layer using Design Patterns, covering Contract Testing and complex Auth.
-* **Data Management:** Architected SQL data prep scripts for environment isolation and test independence.
+#### **Comparus UA** | Senior Automation QA Engineer | *04.2021 — 04.2024*
+* Designed and implemented 150+ E2E tests for 20+ microservices in a multi-tenant fintech ecosystem.
+* Built a modular API testing layer with Postman, contract testing and complex authentication scenarios.
+* Wrote SQL-based test data preparation scripts for environment isolation and test independence.
+* Aligned automation with DevOps and Backend teams, contributing to a **4x increase in release frequency**.
 
-#### **Evoplay** | AQA Engineer | *02.2019 — 04.2021*
-* **Cross-browser Testing:** Developed a UI automation suite for AdTech platforms (Chromium, Firefox, WebKit) for 100k+ users.
-* **Impact:** Enabled faster feature delivery by reducing manual regression from **16 hours to a 4-hour** automated run.
-* **Integration:** Integrated automated suites into the existing CI toolset, providing immediate feedback for every pull request.
+#### **Evoplay** | Automation QA Engineer | *02.2019 — 04.2021*
+* Built cross-browser UI automation (Chromium, Firefox, WebKit) for AdTech products serving 100K+ users; cut manual regression from **16 to 4 hours**.
+* Integrated automated suites into CI pipelines for feedback on every pull request.
 
 #### **Robota.ua** | Manual QA Engineer | *03.2018 — 02.2019*
-* Performed requirement analysis and early defect detection to minimize "cost of quality" within the SDLC.
-* Verified system integrity across UI, API (Postman), and Database (SQL).
+* Functional, UI, API and database testing with Postman and SQL.
 
 ---
 
 ### 🎓 EDUCATION & DEVELOPMENT
-* **Advanced Training:** Advanced Playwright & Software Architecture training.
-* **Languages:** English (B2), Ukrainian (Native), Russian (Native).
-
----
+* Advanced Playwright & Software Architecture training.
+* Languages: English (B2), Ukrainian (Native), Russian (Native).
 
 ### 👨🏼‍💻 BEYOND ENGINEERING
-* **YouTube:** Documenting my travels and experimenting with IT-related content — a creative space for "learning in public" and tech humor.
+* **YouTube:** Documenting my travels and experimenting with IT-related content: a space for learning in public and tech humor.
 * **Mentorship:** Helped several friends transition into QA (now Seniors/Leads). Currently guiding my partner through her first steps in tech.
-
----
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="playwright" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-</p>
